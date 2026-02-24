@@ -52,4 +52,5 @@ The application will start immediately.
 
 ## Author
 
-* razvanistrate
+* Razvan Istrate
+
